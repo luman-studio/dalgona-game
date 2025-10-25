@@ -30,7 +30,7 @@ function Draw3DText(x, y, z, text, textSize)
 end
 
 function DrawIndicator(location, color)
-    if HasStreamedTextureDictLoaded("squidgame") then
+    if HasStreamedTextureDictLoaded("ls-dalgona-game") then
         local scale = 3.2
         DrawMarker(
             9, -- type (6 is a vertical and 3D ring)
@@ -43,11 +43,11 @@ function DrawIndicator(location, color)
             true, -- face camera
             2, -- dunno, lol, 100% cargo cult
             false, -- rotates
-            "squidgame", "3", -- texture
+            "ls-dalgona-game", "3", -- texture
             false -- Projects/draws on entities
         )
     else
-        RequestStreamedTextureDict("squidgame", true)
+        RequestStreamedTextureDict("ls-dalgona-game", true)
     end
 end
 

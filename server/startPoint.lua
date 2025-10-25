@@ -66,8 +66,6 @@ function tryPushPlayerToLobby(playerId)
 
     refreshGameInfo()
 
-    Player(playerId).state:set("squidgame:inFinishZone", false, true)
-
     return true
 end
 
